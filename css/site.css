@@ -98,6 +98,7 @@ ul.rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px;margin-top:32px}
 .cols h5{font-weight:400;font-size:13px;color:var(--slate);margin:0 0 10px}
 .cols p{margin:0}
+@media(min-width:760px){.cols>div:last-child{justify-self:end;text-align:right}}
 footer{margin-top:112px;border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:28px;font-size:14px;color:var(--slate)}
 /* reveal */
